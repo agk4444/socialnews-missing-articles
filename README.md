@@ -4,3 +4,8 @@ RSS 2.0 feed of major news stories missing from socialnews.xyz, in the same sche
 
 - Test file only for now — the production generator + schedule are still being set up.
 - Each item carries the `<!-- sn-feed:missing -->` marker and a `param=missing-<uuid>` guid, which the auto featured-image plugin (`sn-auto-featured-image.php`) detects.
+
+## Feed rules
+- Stories are rewritten in our own words, never the source's copy.
+- Images are AI-generated illustrations hosted here in `images/` — no hotlinked source photos.
+- IANS wire stories are excluded: the site already imports the IANS feed directly, and most Telugu sites republish IANS copy, so those stories are not "missing".
