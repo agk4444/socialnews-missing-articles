@@ -9,3 +9,4 @@ RSS 2.0 feed of major news stories missing from socialnews.xyz, in the same sche
 - Stories are rewritten in our own words, never the source's copy.
 - Images are AI-generated illustrations hosted here in `images/` — no hotlinked source photos.
 - IANS wire stories are excluded: the site already imports the IANS feed directly, and most Telugu sites republish IANS copy, so those stories are not "missing".
+- Currency: candidates must be fresh (published within the last 24 hours at generation time). Every regeneration re-verifies live items — still accurate, not superseded, corrected or withdrawn — and drops stale ones. Unconfirmed items (e.g. single-source reports) are re-checked each run and updated or dropped if the source confirms or denies them.
