@@ -2,14 +2,43 @@
 
 RSS 2.0 feed of major news stories missing from socialnews.xyz, in the same schema as the IANS import feed (`feed/ians.xml`). Served via GitHub Pages at https://agk4444.github.io/socialnews-missing-articles/missing.xml
 
-- Test file only for now — the production generator + schedule are still being set up.
-- Each item carries a `param=missing-<uuid>` guid, which the auto featured-image plugin (`sn-auto-featured-image.php`) detects.
+Live since Dec 15, 2026. Regenerated HOURLY by an automated job (cron `missing-articles-feed-hourly-refresh`). Each run adds at most 2 fresh stories, re-verifies live items, drops items older than 24h, and keeps the LAST 10 items (newest by pubDate). Commit + push only when the file actually changed; a run that finds nothing new does nothing. The run reports to the site owner only when stories were added or dropped.
 
-## Feed rules
-- Stories are rewritten in our own words, never the source's copy.
-- Images are AI-generated illustrations hosted here in `images/` — no hotlinked source photos.
-- IANS wire stories are excluded: the site already imports the IANS feed directly, and most Telugu sites republish IANS copy, so those stories are not "missing".
-- Currency: candidates must be fresh (published within the last 24 hours at generation time). Every regeneration re-verifies live items — still accurate, not superseded, corrected or withdrawn — and drops stale ones. Unconfirmed items (e.g. single-source reports) are re-checked each run and updated or dropped if the source confirms or denies them.
-- Source line: every item ends with "Source: AI Generated" — never credit the outlet the facts came from.
-- Author: every item uses `<author>25</author>` (not 1 like the IANS feed).
-- Schedule: regenerated HOURLY by an automated job (set up Dec 15, 2026, Gopi's call). Each run: find fresh major stories missing from the site, add AT MOST 2 new items, re-verify live items (drop any stale/superseded/corrected/withdrawn), drop items older than 24h, and keep only the LAST 10 items (newest by pubDate). Commit + push ONLY when the file actually changed; a run that finds nothing new does nothing. Report to Gopi only when stories were added or items dropped.
+## Sources
+
+- Wires, national, Telugu, sports, business, world news. Candidates must have been published within the last 24 hours.
+- Trending topics on social media (added Dec 16, 2026): X/Twitter trends (US + India), Reddit popular/news, YouTube trending, Google Trends. A trending topic qualifies only if it is genuinely major/newsworthy — no memes or low-value viral fluff. Rumors and unconfirmed buzz are framed honestly as unconfirmed reports, never presented as fact. Social-trend candidates count toward the same max 2 new stories per run.
+- IANS wire stories are EXCLUDED: the site already imports the IANS feed directly, and most Telugu sites republish IANS copy, so those stories are not "missing".
+
+## Gap-check (before adding anything)
+
+Every candidate is checked against socialnews.xyz with TARGETED searches for the exact story. One broad query is not enough. A story already on the site under a slightly different headline is a duplicate, not a new story — near-identical titles from earlier feed items must be rejected. (Dec 16, 2026 lesson: a Zelensky step-down item was re-added because the site already had the same story as post 7939897; it had to be pulled from the feed before import.)
+
+## Writing rules
+
+- Stories are REWRITTEN in our own words — new headline, fresh structure, never the source's copy. Facts only, no invented details.
+- Every item ends with exactly "Source: AI Generated" — never credit the outlet the facts came from.
+- Author is `<author>25</author>` on every item (not 1 like the IANS feed).
+- No HTML comment markers anywhere in descriptions — the importer drops descriptions that start with one. Detection is via the guid only.
+
+## Images
+
+- One AI-GENERATED illustrative image per story, hosted here in `images/` — no hotlinked source photos, no real-person likeness, no fake documentary photos of real events/people.
+- All feed images are horizontal/landscape (16:9).
+- Movie review images are poster graphics with the rating and other text baked in — movie title, tagline and star rating as text on the image, same mood/palette/composition as the official poster style, original AI art only, no actor likeness. (Standing pattern since Dec 16, 2026, modelled on the Sardar 2 poster.)
+
+## Movie reviews
+
+- Reviews are written as the site's own critic review with a star rating (Kerub-style), not a critic-consensus roundup. The rating goes in round brackets in the title, e.g. "(Rating: 3.0)".
+- Review items carry the "Reviews" category — category NAME is "Reviews", slug is "movie-reviews" (the two differ; the archive URL is /category/movies/movie-reviews/).
+- A rewritten review goes in as a SEPARATE new item with a fresh guid. The importer never updates existing posts, so editing an item in place does nothing.
+
+## Item schema
+
+Each new item follows the existing items exactly: `<author>25</author>`; 2-3 categories; autopostToMastodon on; two applesection entries (copy from an existing item); jetpackmsg (title + hashtags + #socialnewsxyz); fresh UUID guid `http://specpals.com/html_parser/ians_download.php?param=missing-<uuid4>`; pubDate current (RFC 2822); description CDATA starting with the `<img>` tag (class='aligncenter size-full', alt/title = item title) pointing at `https://agk4444.github.io/socialnews-missing-articles/images/<slug>.jpg`, then `<p>` paragraphs, ending with "Source: AI Generated".
+
+## Downstream: how items go live on the site
+
+- The site's `feed_pull` importer pulls this feed every ~10 minutes, so a story goes live within ~15 minutes of a regeneration. It imports as drafts, dedups by guid (stored as post meta `fp_guid`), and NEVER updates an existing post — a changed item needs a fresh guid to re-import, and a deleted post's guid stays on a deleted-guids list, so re-adding also needs a fresh guid.
+- The auto featured-image plugin (`sn-auto-featured-image.php`, v1.3.3, missing-feed only) sweeps every 5 minutes: it sideloads the first content image as the post thumbnail, rewrites the inline `<img>` in the post content to the site's own copy, and publishes the draft once it has a featured image.
+- This repo touches nothing on the WordPress site directly. No secrets live here.
