@@ -25,6 +25,7 @@ Every candidate is checked against socialnews.xyz with TARGETED searches for the
 
 - One AI-GENERATED illustrative image per story, hosted here in `images/` — no hotlinked source photos, no real-person likeness, no fake documentary photos of real events/people.
 - All feed images are horizontal/landscape (16:9).
+- When a story is dropped from the feed, its image file in `images/` (and its media-generation metadata file, if any) is deleted too, so the repo does not accumulate orphans — but only when no remaining item references that image.
 - Movie review images are poster graphics with the rating and other text baked in — movie title, tagline and star rating as text on the image, same mood/palette/composition as the official poster style, original AI art only, no actor likeness. (Standing pattern since Dec 16, 2026, modelled on the Sardar 2 poster.)
 
 ## Movie reviews
