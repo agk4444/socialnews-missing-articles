@@ -25,7 +25,8 @@ Surviving candidates are then checked against socialnews.xyz with TARGETED searc
 
 ## Images
 
-- One AI-GENERATED illustrative image per story, hosted here in `images/` — no hotlinked source photos, no real-person likeness, no fake documentary photos of real events/people.
+- **Default (Gopi's Dec 17 call): when a suitable on-topic photo already exists on socialnews.xyz, use that real photo instead of AI art.** Pick the photo at generation time, before import — swapping the image after import never reaches an already-imported draft. Only generate an AI illustration when no good site photo exists.
+- AI illustrations, when used: one AI-GENERATED illustrative image per story, hosted here in `images/` — no hotlinked source photos, no real-person likeness, no fake documentary photos of real events/people.
 - All feed images are horizontal/landscape (16:9).
 - When a story is dropped from the feed, its image file in `images/` (and its media-generation metadata file, if any) is deleted too, so the repo does not accumulate orphans — but only when no remaining item references that image.
 - Movie review images are poster graphics with the rating and other text baked in — movie title, tagline and star rating as text on the image, same mood/palette/composition as the official poster style, original AI art only, no actor likeness. (Standing pattern since Dec 16, 2026, modelled on the Sardar 2 poster.)
@@ -38,10 +39,12 @@ Surviving candidates are then checked against socialnews.xyz with TARGETED searc
 
 ## Item schema
 
-Each new item follows the existing items exactly: `<author>25</author>`; 2-3 categories; autopostToMastodon on; two applesection entries (copy from an existing item); jetpackmsg (title + hashtags + #socialnewsxyz); fresh UUID guid `http://specpals.com/html_parser/ians_download.php?param=missing-<uuid4>`; pubDate current (RFC 2822); description CDATA starting with the `<img>` tag (class='aligncenter size-full', alt/title = item title) pointing at `https://agk4444.github.io/socialnews-missing-articles/images/<slug>.jpg`, then `<p>` paragraphs, ending with "Source: AI Generated".
+Each new item follows the existing items exactly: `<author>25</author>`; 2-3 categories; autopostToMastodon on; two applesection entries (copy from an existing item); jetpackmsg (title + hashtags + #socialnewsxyz); fresh UUID guid `http://specpals.com/html_parser/ians_download.php?param=missing-<uuid4>`; pubDate current (RFC 2822); description MUST be ONE fully-escaped text node — escaped `<img>` tag first (class='aligncenter size-full', alt/title = item title) pointing at `https://agk4444.github.io/socialnews-missing-articles/images/<slug>.jpg` (or the real site photo's URL when the photo default applies), then escaped `<p>` body paragraphs, ending with escaped `<p>Source: AI Generated</p>`. NO literal child elements inside any `<description>` — never append `<p>` subelements; with ElementTree, set `desc.text` to the full HTML string and remove any `<p>` children. Verify before every push: the XML parses AND `grep -c '<p>' missing.xml` is 0 AND every description contains its body text as escaped `&lt;p&gt;`.
+
+(Dec 17, 2026 lesson: the 06:23 run wrote descriptions as mixed content — escaped `<img>` text followed by literal `<p>` children. The WordPress importer only picks up text nodes, so all 9 posts imported from that format went live with ONLY the photo and "Source: AI Generated", no body text — France, NK crypto, Hormuz, Mulberry, Italy, BoE, Lutnick, Epstein override, ECB. The feed was reformatted to single escaped text nodes, and the auto featured-image plugin v1.3.8 repairs the blank posts in place from the live feed.)
 
 ## Downstream: how items go live on the site
 
 - The site's `feed_pull` importer pulls this feed every ~10 minutes, so a story goes live within ~15 minutes of a regeneration. It imports as drafts, dedups by guid (stored as post meta `fp_guid`), and NEVER updates an existing post — a changed item needs a fresh guid to re-import, and a deleted post's guid stays on a deleted-guids list, so re-adding also needs a fresh guid.
-- The auto featured-image plugin (`sn-auto-featured-image.php`, v1.3.3, missing-feed only) sweeps every 5 minutes: it sideloads the first content image as the post thumbnail, rewrites the inline `<img>` in the post content to the site's own copy, and publishes the draft once it has a featured image.
+- The auto featured-image plugin (`sn-auto-featured-image.php`, v1.3.8, missing-feed only) sweeps every 5 minutes: it sideloads the first content image as the post thumbnail, rewrites the inline `<img>` in the post content to the site's own copy, publishes the draft once it has a featured image, and (since 1.3.8) restores the body text of blank-imported posts from the live feed.
 - This repo touches nothing on the WordPress site directly. No secrets live here.
