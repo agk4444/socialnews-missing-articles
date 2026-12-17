@@ -12,7 +12,7 @@ Live since Dec 15, 2026. Regenerated HOURLY by an automated job (cron `missing-a
 
 ## Gap-check (before adding anything)
 
-Every candidate is checked against socialnews.xyz with TARGETED searches for the exact story. One broad query is not enough. A story already on the site under a slightly different headline is a duplicate, not a new story — near-identical titles from earlier feed items must be rejected. (Dec 16, 2026 lesson: a Zelensky step-down item was re-added because the site already had the same story as post 7939897; it had to be pulled from the feed before import.)
+Every candidate is checked against socialnews.xyz with TARGETED searches for the exact story. One broad query is not enough. A story already on the site under a slightly different headline is a duplicate, not a new story — near-identical titles from earlier feed items must be rejected. (Dec 16, 2026 lesson: a Zelensky step-down item was re-added because the site already had the same story as post 7939897; it had to be pulled from the feed before import. Same day, the Iraq militia-disband story was re-added after being dropped for the cap — the site already had it as post 7942885 from the morning feed item.) "Not in the current feed" does NOT mean missing from the site: a story that was in the feed earlier today and was dropped for the cap was almost certainly already imported as a site post — never re-add such a story without first confirming the site does NOT have it.
 
 ## Writing rules
 
