@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 85,
+  "count": 86,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -86,6 +86,7 @@
     "Woolworths says online shopping will stay down until 2027 after cyberattacks",
     "Zelensky calls Trump's claim Ukraine doesn't want peace 'nonsense'",
     "Zelensky says he would step down if Russia ends the war",
-    "Zelenskyy offers to step down if Putin ends the war, saying he is ready to quit"
+    "Zelenskyy offers to step down if Putin ends the war, saying he is ready to quit",
+    "Two oil tankers explode after hitting mines in Strait of Hormuz, Iran says"
   ]
 }
