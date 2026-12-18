@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 109,
+  "count": 111,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -110,6 +110,8 @@
     "House passes six-month FISA surveillance extension 333-88, sending it to the Senate",
     "Israel advances plans for more than 3,000 settler homes in West Bank in first move under new government",
     "US State Department takes some systems offline after 'potential security incident'",
-    "School boards sue to block federal school choice tax credit rules two weeks before launch"
+    "School boards sue to block federal school choice tax credit rules two weeks before launch",
+    "Justice Department plans court challenge to Epstein files law as first lawsuit lands within minutes",
+    "Landslide in Peru's Andes kills at least 13, leaves four missing in Huancavelica"
   ]
 }
