@@ -18,7 +18,7 @@ Surviving candidates are then checked against socialnews.xyz with TARGETED searc
 
 ## Writing rules
 
-- Stories are REWRITTEN in our own words — new headline, fresh structure, never the source's copy. Facts only, no invented details.
+- Stories are REWRITTEN in our own words — new headline, fresh structure, never the source's copy. Facts only, no invented details. Length target (Dec 18 call): aim for ~350 words of body text per story (items ran ~140-300 words, avg ~220, before this). The extra length must be real material from the source reporting — background, context, why it matters, what's next — never padding or invented detail. If the source facts only support a shorter piece, write the shorter piece; do not pad to hit the target.
 - Every item ends with exactly "Source: AI Generated" — never credit the outlet the facts came from.
 - Author is `<author>25</author>` on every item (not 1 like the IANS feed).
 - No HTML comment markers anywhere in descriptions — the importer drops descriptions that start with one. Detection is via the guid only.
