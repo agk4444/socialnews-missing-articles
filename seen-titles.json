@@ -1,6 +1,6 @@
 {
-  "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 111,
+  "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
+  "count": 113,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -27,7 +27,7 @@
     "First Majestic to buy Endeavour Silver in $2.6 billion deal, creating a silver giant",
     "Four US states sue OpenAI, Anthropic and Google to halt 'high-risk' AI models",
     "Four states sue OpenAI, Anthropic and seven more AI firms to halt high-risk models",
-    "France fines Meta €275 million over online ad practices",
+    "France fines Meta \u20ac275 million over online ad practices",
     "France tables reworked under-15 social media ban, aiming for April 1 start",
     "French top court clears way for ruling on Le Pen appeal before 2027 election",
     "Google launches free Gemini agent that runs errands in the background",
@@ -100,7 +100,7 @@
     "House passes ROTOR aviation safety bill 413-9, sending it to Trump's desk",
     "NBA owners set vote on $10.5 billion Las Vegas expansion team as Seattle return nears",
     "Kovvur's Question: Who Really Runs the Constituency?",
-    "Senate Overrides Trump's Epstein Veto 98–1: The Files Bill Is Now Law",
+    "Senate Overrides Trump's Epstein Veto 98\u20131: The Files Bill Is Now Law",
     "More people left the US than moved in for first time in 72 years, Census Bureau says",
     "Congress passes bill banning Chinese cars in the US until at least 2042, sending it to Trump",
     "ECB raises rates to 2.75% in third hike of the year as energy shock lingers",
@@ -112,6 +112,8 @@
     "US State Department takes some systems offline after 'potential security incident'",
     "School boards sue to block federal school choice tax credit rules two weeks before launch",
     "Justice Department plans court challenge to Epstein files law as first lawsuit lands within minutes",
-    "Landslide in Peru's Andes kills at least 13, leaves four missing in Huancavelica"
+    "Landslide in Peru's Andes kills at least 13, leaves four missing in Huancavelica",
+    "Block to pay $964 million in DOJ settlement over Cash App money-laundering failures",
+    "Family sues Musk's SpaceX over Grok gambling advice and suicide instructions in first wrongful death case"
   ]
 }
