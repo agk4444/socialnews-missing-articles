@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 137,
+  "count": 139,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -138,6 +138,8 @@
     "FDA approves Glemway, Novo Nordisk's new once-weekly weight-loss shot",
     "At least 15 migrants, including seven children, die as dinghy hits rocks off Lampedusa",
     "US blacklists 47 entities, including Megaspeed Indonesia, over AI chip diversion to China",
-    "WHO chief Tedros returns to Congo seeking truce to save Ebola response"
+    "WHO chief Tedros returns to Congo seeking truce to save Ebola response",
+    "Google launches Gemini Helium, a faster, leaner AI model to replace month-old Hydrogen",
+    "Roberto Martinez set to take over as US men's soccer coach, reports say"
   ]
 }
