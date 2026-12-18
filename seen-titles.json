@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 115,
+  "count": 117,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -116,6 +116,8 @@
     "Block to pay $964 million in DOJ settlement over Cash App money-laundering failures",
     "Family sues Musk's SpaceX over Grok gambling advice and suicide instructions in first wrongful death case",
     "Egypt to train new civilian police force for Gaza under deal with Trump's Board of Peace",
-    "Spanish police raid far-right Vox party headquarters in EU fraud investigation"
+    "Spanish police raid far-right Vox party headquarters in EU fraud investigation",
+    "ICC unseals arrest warrants for two Venezuelan officials over crimes against humanity",
+    "MacDill bomb suspect expelled by China, arrested by FBI and pleads not guilty"
   ]
 }
