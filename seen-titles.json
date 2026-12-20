@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 213,
+  "count": 215,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -214,6 +214,8 @@
     "El Niño floods kill at least 11 in western Ecuador as rescuers search for the missing",
     "Stanley Cup-winning goaltender Antti Niemi dies at 43 after accident at home",
     "Iowa stuns No. 6 Tennessee 25-24 in CFP thriller for first playoff win in program history",
-    "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked"
+    "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked",
+    "Ohio Supreme Court upholds ban on puberty blockers and hormones for minors in 6-1 ruling",
+    "QantasLink pilot bans cancel Christmas flights as pay dispute grounds A220 jets"
   ]
 }
