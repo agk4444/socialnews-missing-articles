@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 204,
+  "count": 206,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -205,6 +205,8 @@
     "Senate passes college sports overhaul 71-27, sending landmark bill to Trump",
     "Seahawks rally past Eagles 25-17 to end Philadelphia's playoff hopes",
     "Hezbollah stages largest anti-government rally yet in Beirut as Qassem demands US envoy's expulsion",
-    "Brazil court cuts sentences for dozens of Bolsonaro supporters under new Dosimetry Law"
+    "Brazil court cuts sentences for dozens of Bolsonaro supporters under new Dosimetry Law",
+    "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
+    "Senate votes 73-25 to renew FISA surveillance powers through June 2027, sending bill to Trump"
   ]
 }
