@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 193,
+  "count": 195,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -194,6 +194,8 @@
     "Seven killed in Bangladesh as Hasina supporters clash with forces over her planned return",
     "Anthropic tops $2 trillion market value for first time ahead of Nasdaq-100 debut",
     "US intelligence blames Russia's GRU for deadly blast at Serbian explosives factory",
-    "Melania Trump demands apology from Massie over Epstein files claim"
+    "Melania Trump demands apology from Massie over Epstein files claim",
+    "Spain hit by wave of cyberattacks as rail operator Renfe confirms customer data stolen",
+    "Molly Picklum wins second straight surfing world title at Pipeline"
   ]
 }
