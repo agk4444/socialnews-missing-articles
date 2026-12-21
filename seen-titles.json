@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 249,
+  "count": 251,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -250,6 +250,8 @@
     "Anwar names Khaled Nordin deputy PM in reshuffle after Zahid quits",
     "China expels former Zhejiang party chief Yi Lianhong over bribery and statistics fraud",
     "Trump administration proposes paying stay-at-home parents from federal childcare funds",
-    "Bitcoin slips below $46,000 as 2026 losses near 48%, worst year since 2022"
+    "Bitcoin slips below $46,000 as 2026 losses near 48%, worst year since 2022",
+    "Israeli shells hit UN warehouse sheltering displaced Gazans, killing three including a child",
+    "EU 'Made in Europe' and car emissions talks collapse, pushing both files into 2027"
   ]
 }
