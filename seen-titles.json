@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 251,
+  "count": 253,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -252,6 +252,8 @@
     "Trump administration proposes paying stay-at-home parents from federal childcare funds",
     "Bitcoin slips below $46,000 as 2026 losses near 48%, worst year since 2022",
     "Israeli shells hit UN warehouse sheltering displaced Gazans, killing three including a child",
-    "EU 'Made in Europe' and car emissions talks collapse, pushing both files into 2027"
+    "EU 'Made in Europe' and car emissions talks collapse, pushing both files into 2027",
+    "Samsung plans $15 billion bet on next-generation HBM4E memory to challenge SK Hynix",
+    "DeSantis suspends Florida prosecutor Monique Worrell a second time, 15 days before leaving office"
   ]
 }
