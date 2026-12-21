@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 254,
+  "count": 255,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -255,6 +255,7 @@
     "EU 'Made in Europe' and car emissions talks collapse, pushing both files into 2027",
     "Samsung plans $15 billion bet on next-generation HBM4E memory to challenge SK Hynix",
     "DeSantis suspends Florida prosecutor Monique Worrell a second time, 15 days before leaving office",
-    "Kabila-allied rebels seize Sange in eastern Congo as they advance on Uvira, residents say"
+    "Kabila-allied rebels seize Sange in eastern Congo as they advance on Uvira, residents say",
+    "YouTubers say they hid an AirTag on HMS Prince of Wales and tried to sell its location in China; Royal Navy finds no trace"
   ]
 }
