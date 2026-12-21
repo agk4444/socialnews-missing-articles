@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 231,
+  "count": 233,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -232,6 +232,8 @@
     "Malaysia's Barisan Nasional quits Anwar's unity government as ministers resign",
     "Violent protests in Tel Aviv leave 43 police injured as Netanyahu vows to keep fighting Eisenkot government",
     "UN-backed panel finds famine likely in three South Sudan areas as hunger crisis deepens",
-    "Liberman gives Hamas three months to disarm, tying Gaza rebuilding to laying down arms"
+    "Liberman gives Hamas three months to disarm, tying Gaza rebuilding to laying down arms",
+    "Ravens and Steelers play to 13-13 overtime tie, the first in rivalry history, as Baltimore is eliminated",
+    "Lions beat Vikings 27-24 behind Gibbs to pull even with Bears atop NFC North"
   ]
 }
