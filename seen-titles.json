@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 295,
+  "count": 297,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -296,6 +296,8 @@
     "Australia cyberattacks surge 70% as Albanese holds emergency National Cabinet and blames offshore crime gangs",
     "White House AI task force says existing laws already cover AI harms, no new rules needed for now",
     "S&P cuts Nvidia's credit rating to AA- with negative outlook, citing governance and export-control risks",
-    "Trump taps energy council chief Jarrod Agen as new White House communications director"
+    "Trump taps energy council chief Jarrod Agen as new White House communications director",
+    "Ukraine's homegrown FP-7 ballistic missile scores first fully effective strike on Russian target in Kherson",
+    "Beirut port blast judge issues long-awaited indictment, orders arrest of nine former security chiefs"
   ]
 }
