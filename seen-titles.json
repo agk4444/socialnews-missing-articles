@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 284,
+  "count": 286,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -285,6 +285,8 @@
     "FTC sues Roblox and CEO David Baszucki over child safety, alleging parents were misled",
     "LNG carrier struck and set ablaze off UAE as Gulf shipping attacks spread to the Gulf of Oman",
     "Kushner tells Europe: strike a security deal with Russia or US will not protect Ukraine",
-    "Novo Nordisk asks US trade panel to block semaglutide imports from 32 firms"
+    "Novo Nordisk asks US trade panel to block semaglutide imports from 32 firms",
+    "Iran orders third nationwide shutdown in a month as gas crisis deepens under US blockade",
+    "ECB tells Europeans to keep emergency cash at home as bank cyberattacks double to 90"
   ]
 }
