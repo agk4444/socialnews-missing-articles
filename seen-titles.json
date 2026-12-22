@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 265,
+  "count": 267,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -266,6 +266,8 @@
     "Capital One to buy Cars.com in $993 million all-cash deal to deepen auto finance push",
     "Saddam Haftar succeeds father as commander of eastern Libya's army in unanimous vote",
     "US approves $12 billion sale of missile-warning satellites to Saudi Arabia as Houthi attacks intensify",
-    "Nike ends Kevin Durant's lifetime deal after 19 years in dispute over youth basketball league"
+    "Nike ends Kevin Durant's lifetime deal after 19 years in dispute over youth basketball league",
+    "Kansas declares disaster emergency after AI cyberattack exposes unemployment claimant data",
+    "Nigeria closes Niger border crossings after nearly 13,000 expelled Mahamid Arabs arrive in Yobe"
   ]
 }
