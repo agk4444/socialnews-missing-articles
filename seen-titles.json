@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 333,
+  "count": 335,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -334,6 +334,8 @@
     "SpaceX set to buy about $250 billion of Nvidia chips in 2027, becoming its biggest customer",
     "Nvidia AI chips found in Iranian drones used to attack US forces, intelligence officials say",
     "China weighs broader rare earth export curbs, including a possible ban, in retaliation for US chip bill",
-    "UN chief urges donors to back $37 billion aid appeal for 2027 as 234 million people face need"
+    "UN chief urges donors to back $37 billion aid appeal for 2027 as 234 million people face need",
+    "Toyota in talks on hybrid supply deal and possible stake in Nissan, Nikkei reports",
+    "Japan lines up record $939 billion budget as Takaichi targets living costs and defence"
   ]
 }
