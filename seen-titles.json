@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 304,
+  "count": 306,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -305,6 +305,8 @@
     "Spain's Supreme Court upholds Rubiales conviction over World Cup kiss, making it final",
     "Nintendo drops first trailer for live-action Legend of Zelda movie, revealing Ganondorf and April 2027 release",
     "Indian banks face worst cash crunch since 2010 as tax outflows drain Rs 3.4 lakh crore",
-    "Clint Eastwood, Hollywood icon who defined the Western and became an Oscar-winning director, dies at 96"
+    "Clint Eastwood, Hollywood icon who defined the Western and became an Oscar-winning director, dies at 96",
+    "Russian strikes kill six in Zaporizhzhia in three-hour barrage days before Christmas truce",
+    "NBA owners unanimously approve Las Vegas expansion team in $13 billion deal, first expansion in 24 years"
   ]
 }
