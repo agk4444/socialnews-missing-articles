@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 324,
+  "count": 326,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -325,6 +325,8 @@
     "Kansas governor pardons former mayor who voted as a noncitizen, in final weeks in office",
     "A Practical Guide to Choosing School Cafeteria Tables for Elementary Through High School",
     "NASA sets emergency Christmas spacewalks to fix failed cooling loop on space station",
-    "Justice Department sues Connecticut again over law limiting federal immigration enforcement"
+    "Justice Department sues Connecticut again over law limiting federal immigration enforcement",
+    "Honda ends all joint projects with GM after 25 years, leaving its US line-up without an EV",
+    "Serbia’s student movement picks former central bank chief Soskic as prime minister-designate"
   ]
 }
