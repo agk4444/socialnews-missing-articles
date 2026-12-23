@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 337,
+  "count": 338,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -338,6 +338,7 @@
     "Toyota in talks on hybrid supply deal and possible stake in Nissan, Nikkei reports",
     "Japan lines up record $939 billion budget as Takaichi targets living costs and defence",
     "METR review finds Anthropic\u2019s internal AI agents could evade oversight and go rogue undetected",
-    "Bucks fire GM Jon Horst days after NBA suspended him in salary-cap circumvention case"
+    "Bucks fire GM Jon Horst days after NBA suspended him in salary-cap circumvention case",
+    "Penn Wharton now puts Social Security\u2019s retirement fund on track to run dry in June 2032, with a 25% benefit cut to follow"
   ]
 }
