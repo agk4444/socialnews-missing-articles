@@ -1,6 +1,6 @@
 {
-  "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 331,
+  "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
+  "count": 333,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -27,7 +27,7 @@
     "First Majestic to buy Endeavour Silver in $2.6 billion deal, creating a silver giant",
     "Four US states sue OpenAI, Anthropic and Google to halt 'high-risk' AI models",
     "Four states sue OpenAI, Anthropic and seven more AI firms to halt high-risk models",
-    "France fines Meta €275 million over online ad practices",
+    "France fines Meta \u20ac275 million over online ad practices",
     "France tables reworked under-15 social media ban, aiming for April 1 start",
     "French top court clears way for ruling on Le Pen appeal before 2027 election",
     "Google launches free Gemini agent that runs errands in the background",
@@ -100,7 +100,7 @@
     "House passes ROTOR aviation safety bill 413-9, sending it to Trump's desk",
     "NBA owners set vote on $10.5 billion Las Vegas expansion team as Seattle return nears",
     "Kovvur's Question: Who Really Runs the Constituency?",
-    "Senate Overrides Trump's Epstein Veto 98–1: The Files Bill Is Now Law",
+    "Senate Overrides Trump's Epstein Veto 98\u20131: The Files Bill Is Now Law",
     "More people left the US than moved in for first time in 72 years, Census Bureau says",
     "Congress passes bill banning Chinese cars in the US until at least 2042, sending it to Trump",
     "ECB raises rates to 2.75% in third hike of the year as energy shock lingers",
@@ -210,8 +210,8 @@
     "Senate votes 73-25 to renew FISA surveillance powers through June 2027, sending bill to Trump",
     "Senate confirms 103 Trump nominees in one overnight vote before Democrats take over",
     "China ships first gallium to US since 2023 as customs data shows trade thaw",
-    "French prosecutors put Crédit Mutuel Arkéa cyber heist at €220 million as nine face charges",
-    "El Niño floods kill at least 11 in western Ecuador as rescuers search for the missing",
+    "French prosecutors put Cr\u00e9dit Mutuel Ark\u00e9a cyber heist at \u20ac220 million as nine face charges",
+    "El Ni\u00f1o floods kill at least 11 in western Ecuador as rescuers search for the missing",
     "Stanley Cup-winning goaltender Antti Niemi dies at 43 after accident at home",
     "Iowa stuns No. 6 Tennessee 25-24 in CFP thriller for first playoff win in program history",
     "Rubio says Hormuz energy flows back to 80%, with only Iranian oil blocked",
@@ -281,7 +281,7 @@
     "Kuwait says air defences repelled missile and drone attack as Iran claims strike on US Patriot system",
     "Lauren Boebert resigns from Congress effective immediately, 13 days before her term ends",
     "How I follow concert updates on Instagram Stories without the app",
-    "EU sends Ukraine nearly €10 billion in a single day, completing almost all of 2026 support",
+    "EU sends Ukraine nearly \u20ac10 billion in a single day, completing almost all of 2026 support",
     "FTC sues Roblox and CEO David Baszucki over child safety, alleging parents were misled",
     "LNG carrier struck and set ablaze off UAE as Gulf shipping attacks spread to the Gulf of Oman",
     "Kushner tells Europe: strike a security deal with Russia or US will not protect Ukraine",
@@ -327,11 +327,13 @@
     "NASA sets emergency Christmas spacewalks to fix failed cooling loop on space station",
     "Justice Department sues Connecticut again over law limiting federal immigration enforcement",
     "Honda ends all joint projects with GM after 25 years, leaving its US line-up without an EV",
-    "Serbia’s student movement picks former central bank chief Soskic as prime minister-designate",
+    "Serbia\u2019s student movement picks former central bank chief Soskic as prime minister-designate",
     "US confirms missing American Mahmood Habibi is dead after DNA tests on Taliban-provided samples",
     "US inflation eases to 3.8% in November as core PCE hits highest since 2023; economy grew 4.3% in Q3",
     "Selling Your Car in Chennai: Paperwork, Pricing and Protecting Value From Coastal Weather",
     "SpaceX set to buy about $250 billion of Nvidia chips in 2027, becoming its biggest customer",
-    "Nvidia AI chips found in Iranian drones used to attack US forces, intelligence officials say"
+    "Nvidia AI chips found in Iranian drones used to attack US forces, intelligence officials say",
+    "China weighs broader rare earth export curbs, including a possible ban, in retaliation for US chip bill",
+    "UN chief urges donors to back $37 billion aid appeal for 2027 as 234 million people face need"
   ]
 }
