@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 361,
+  "count": 363,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -362,6 +362,8 @@
     "Altria and Japan Tobacco make final \u00a340-a-share bid for Imperial Brands ahead of Christmas Eve deadline",
     "US approves $12 billion missile-warning satellite sale to Saudi Arabia as Houthi attacks mount",
     "Spain to boycott Eurovision 2027 over Israel's participation in second straight withdrawal",
-    "Trump signs memo ordering review of white-collar job offshoring, putting India's GCC hubs on notice"
+    "Trump signs memo ordering review of white-collar job offshoring, putting India's GCC hubs on notice",
+    "King Movie Review: Shah Rukh Khan Reigns in a Spectacle That Runs Long (3.5/5)",
+    "Dada Movie Review: Balakrishna's Mass Shines in a Routine Drama (2.5/5)"
   ]
 }
