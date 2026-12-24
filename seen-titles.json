@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 352,
+  "count": 354,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -353,6 +353,8 @@
     "SpaceX confirms it slowed Starlink in Ukraine over unauthorized drone use",
     "US Energy Department proposes rule to restrict foreign equipment on power grid",
     "South Korea orders Bank of Korea and 173 other institutions out of Seoul in biggest relocation in two decades",
-    "China fines two Japanese firms $77 million over illegal gallium exports in record export-control penalty"
+    "China fines two Japanese firms $77 million over illegal gallium exports in record export-control penalty",
+    "International force expected to deploy to Gaza by February 2027, Board of Peace adviser says",
+    "Finland shoots down suspected drone that crossed from Russia in first such firing since World War II"
   ]
 }
