@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 373,
+  "count": 375,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -374,6 +374,8 @@
     "Bangladesh signs $2.3 billion deal with China for 20 J-10CE fighter jets",
     "Andhra Pradesh orders probe after 36-foot Hanuman statue removed during road work",
     "Apple rushes out iOS 27.3.1 as iPhone backup flaw is exploited in targeted attacks",
-    "Cloudflare reports 3,000% jump in cyberattack emergency calls as AI agents drive hacking"
+    "Cloudflare reports 3,000% jump in cyberattack emergency calls as AI agents drive hacking",
+    "Trump signals he may veto AI chip export curbs, warning of 'large-scale trade war'",
+    "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai after hospitalization"
   ]
 }
