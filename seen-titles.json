@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 346,
+  "count": 348,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -347,6 +347,8 @@
     "Paraguay declares nationwide climate catastrophe as floods displace more than 200,000",
     "Pennsylvania measles cases top 2,000 as outbreak accelerates, with 11 deaths this year",
     "MLB tells Congress it has lost money for seven straight seasons while defending salary cap push",
-    "Ohio House seat flips to Democrat after recount finds 2,567 overlooked ballots"
+    "Ohio House seat flips to Democrat after recount finds 2,567 overlooked ballots",
+    "Federal judge halts Trump plan to deport 4,400 Somali refugees through January 8",
+    "Warehouse under construction collapses near Laredo, killing three workers"
   ]
 }
