@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 367,
+  "count": 369,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -368,6 +368,8 @@
     "Russia-Ukraine Christmas ceasefire takes effect after deadly strikes kill at least 17",
     "SIR clean-up strikes over 1.06 crore voters off rolls in Telangana and Andhra Pradesh",
     "Nigerian appeals court upholds annulment of Atiku Abubakar's presidential nomination",
-    "Suicide bombing at funeral prayers in Pakistan's Khyber district kills at least 13"
+    "Suicide bombing at funeral prayers in Pakistan's Khyber district kills at least 13",
+    "Israel says it is changing Syria firing rules after its shell killed four UN peacekeepers",
+    "Dow closes back above 50,000 as US-China truce extension lifts Wall Street"
   ]
 }
