@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 385,
+  "count": 387,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -386,6 +386,8 @@
     "South Korea's Supreme Court upholds $706 million divorce settlement for SK chief Chey Tae-won",
     "Israeli strike kills couple in Khan Younis home as Gaza children's hospital loses power",
     "Turkiye begins giving up Russian S-400 missile systems to clear path for F-35 jets",
-    "Qatar blames Iran for strike on LNG carrier Al Shamal, third Qatari gas ship hit this month"
+    "Qatar blames Iran for strike on LNG carrier Al Shamal, third Qatari gas ship hit this month",
+    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands over privacy fears",
+    "UAE investors give up 49% stake in Trump family's crypto firm World Liberty Financial"
   ]
 }
