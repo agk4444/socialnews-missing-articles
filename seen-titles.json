@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 358,
+  "count": 360,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -359,6 +359,8 @@
     "Catherine Pollard sworn in as first woman to lead the United Nations",
     "SK Hynix to put $10 billion into AI and semiconductor fund in 2027",
     "France moves 2027 presidential election to April 11 and 25 to avoid post-May Day runoff",
-    "Altria and Japan Tobacco make final £40-a-share bid for Imperial Brands ahead of Christmas Eve deadline"
+    "Altria and Japan Tobacco make final £40-a-share bid for Imperial Brands ahead of Christmas Eve deadline",
+    "US approves $12 billion missile-warning satellite sale to Saudi Arabia as Houthi attacks mount",
+    "Spain to boycott Eurovision 2027 over Israel's participation in second straight withdrawal"
   ]
 }
