@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 389,
+  "count": 391,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -390,6 +390,8 @@
     "Dutch court orders Meta to halt sales of smart glasses in the Netherlands over privacy fears",
     "UAE investors give up 49% stake in Trump family's crypto firm World Liberty Financial",
     "Singapore to charge Megaspeed over criminal proceeds in Nvidia chip-smuggling case",
-    "Oil falls as Trump rules out immediate military action against Iran"
+    "Oil falls as Trump rules out immediate military action against Iran",
+    "Myanmar military declares 36-hour Christmas ceasefire as opposition dismisses it as untrustworthy",
+    "Chinese coast guard ships intrude into Kinmen waters twice as Beijing launches second enforcement operation east of Taiwan"
   ]
 }
