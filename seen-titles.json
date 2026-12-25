@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 400,
+  "count": 402,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -401,6 +401,8 @@
     "Car blast kills three, injures seven in Damascus's Mezzeh district",
     "Belgium signs over 10 F-16 fighter jets to Ukraine, six fit to fly",
     "Libya reopens Tripoli International Airport after 12 years of closure",
-    "Trinidad and Tobago downgrades Cuba ties, withdraws diplomats from Havana"
+    "Trinidad and Tobago downgrades Cuba ties, withdraws diplomats from Havana",
+    "Three children found dead off Tasmania as search continues for two men after boat capsizes near Bicheno",
+    "Georgia declares statewide emergency as Christmas flooding swamps south Georgia and a dam breach forces evacuations"
   ]
 }
