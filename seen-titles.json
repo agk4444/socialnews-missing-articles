@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 434,
+  "count": 436,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -435,6 +435,8 @@
     "Nearly 200 arrested as right-wing protests against Eisenkot government turn violent across Israel",
     "SoftBank shelves SB Energy IPO, stalling financing for $500 billion Ohio AI campus",
     "Bears edge Packers 21-19 on Christmas Day to clinch playoff berth",
-    "Missiles strike Kyiv within an hour of Christmas truce expiring as Russia rejects extension"
+    "Missiles strike Kyiv within an hour of Christmas truce expiring as Russia rejects extension",
+    "Allen's late strike to Moore lifts Bills past Broncos 24-20 on Christmas Day to seize control of AFC top seed",
+    "Amazon in talks to let Meta and OpenAI AI shopping agents into its store, wary over data and commissions"
   ]
 }
