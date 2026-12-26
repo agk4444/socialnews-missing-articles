@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 467,
+  "count": 469,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -468,6 +468,8 @@
     "Israeli fire kills at least four in Gaza as death toll since ceasefire passes 1,800",
     "Debris from intercepted Houthi missile kills two women in Riyadh, injures 24",
     "South African influencer Sbahle Mpisane, 33, found stabbed to death in Johannesburg",
-    "Health Insurance Plans with Restoration Benefits: How They Work and What to Compare"
+    "Health Insurance Plans with Restoration Benefits: How They Work and What to Compare",
+    "Bombs at Dhaka palace gates, clashes in Faridpur as Bangladesh unrest flares ahead of Hasina's planned return",
+    "Pro-Netanyahu protesters clash with police and set fires in Tel Aviv as Saturday rally turns violent"
   ]
 }
