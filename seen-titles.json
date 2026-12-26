@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 446,
+  "count": 448,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -447,6 +447,8 @@
     "Chad army says 56 soldiers killed in Boko Haram clash at Ligui 3, its heaviest loss in years",
     "At least 14 killed in Christmas Day fire at retirement home in Porto Belo, Brazil",
     "Death toll from Peru mudslide climbs to 73 as heavy rain hampers search for dozens still missing",
-    "At least 17 killed in landslides as El Nino rains batter Ecuador's Esmeraldas coast"
+    "At least 17 killed in landslides as El Nino rains batter Ecuador's Esmeraldas coast",
+    "Ebola death toll in Congo passes 7,000, government data shows",
+    "South Korea says work has begun on its first nuclear-powered submarine as it seeks US fuel"
   ]
 }
