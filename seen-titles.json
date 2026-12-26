@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 450,
+  "count": 452,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -451,6 +451,8 @@
     "Ebola death toll in Congo passes 7,000, government data shows",
     "South Korea says work has begun on its first nuclear-powered submarine as it seeks US fuel",
     "Israel reportedly sets April 15 deadline for Hamas to disarm, warning operations could resume",
-    "UK to ban unlicensed gambling firms from sponsoring sports teams from August 2027"
+    "UK to ban unlicensed gambling firms from sponsoring sports teams from August 2027",
+    "South Africa's 200m record holder Clarence Munyai dies aged 28",
+    "China urges US to end threats of force against Cuba, warning of unpredictable consequences"
   ]
 }
