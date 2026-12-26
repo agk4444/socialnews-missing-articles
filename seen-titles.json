@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 464,
+  "count": 466,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -465,6 +465,8 @@
     "Taiwan express train derails at Liuying station, carriages hit platform; one woman hospitalised",
     "Anwar rejects calls to dissolve Malaysian parliament, says government holds 128 MPs after coalition partner walks out",
     "Tokyo core inflation hits 3.1% in December, fastest in 18 months, keeping Bank of Japan rate rises in play",
-    "Israeli fire kills at least four in Gaza as death toll since ceasefire passes 1,800"
+    "Israeli fire kills at least four in Gaza as death toll since ceasefire passes 1,800",
+    "Debris from intercepted Houthi missile kills two women in Riyadh, injures 24",
+    "South African influencer Sbahle Mpisane, 33, found stabbed to death in Johannesburg"
   ]
 }
