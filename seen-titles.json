@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 488,
+  "count": 490,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -489,6 +489,8 @@
     "AI chatbots abandon safe medical advice when patients push back, Science study finds",
     "Commanders stun Vikings 17-10 and Bengals roll Colts 41-23 in Saturday NFL doubleheader",
     "Israeli strikes kill 11 in Gaza, including senior Hamas West Bank chief al-Awiwi",
-    "Lawmakers from both parties warn Trump against military action in Cuba"
+    "Lawmakers from both parties warn Trump against military action in Cuba",
+    "Gunman fires inside American Dream mall in New Jersey as shoppers flee, no injuries reported",
+    "Hackers drain Rs 3.63 crore from Jio Payments Bank in 17 minutes through vendor system"
   ]
 }
