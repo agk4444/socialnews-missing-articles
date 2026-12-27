@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 496,
+  "count": 500,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -497,6 +497,10 @@
     "RBI restates failed-payment refund rules in one rulebook: Rs 100 a day for late reversals",
     "Telangana gives in-principle nod to 20 paddy silos at Rs 2,000 crore to cut storage losses",
     "At least 21 killed in crush at Tiakola concert in Cameroon capital Yaounde",
-    "Cooper Flagg, 20, becomes youngest ever with 40 points and 15 assists as Mavericks rally past Suns"
+    "Cooper Flagg, 20, becomes youngest ever with 40 points and 15 assists as Mavericks rally past Suns",
+    "Cuba will not surrender, Diaz-Canel vows as US warships and tankers mass near the island",
+    "Justice Department asks for new judge in DC lawsuit over Trump's Washington projects",
+    "First arrests in Rs 92.54-crore Bank of Maharashtra cyber heist as probe shifts to Delhi and Noida",
+    "BJP takes 17 of 35 Chandigarh wards as Congress tops votes and AAP collapses to three"
   ]
 }
