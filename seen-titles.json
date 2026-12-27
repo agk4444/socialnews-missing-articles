@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 500,
+  "count": 502,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -501,6 +501,8 @@
     "Cuba will not surrender, Diaz-Canel vows as US warships and tankers mass near the island",
     "Justice Department asks for new judge in DC lawsuit over Trump's Washington projects",
     "First arrests in Rs 92.54-crore Bank of Maharashtra cyber heist as probe shifts to Delhi and Noida",
-    "BJP takes 17 of 35 Chandigarh wards as Congress tops votes and AAP collapses to three"
+    "BJP takes 17 of 35 Chandigarh wards as Congress tops votes and AAP collapses to three",
+    "Rogers warns internet and TV customers after breach exposes account details in three provinces",
+    "Myanmar's Min Aung Hlaing begins China visit for Mekong summit ahead of February peace conference"
   ]
 }
