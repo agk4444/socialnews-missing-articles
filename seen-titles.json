@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 480,
+  "count": 482,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -481,6 +481,8 @@
     "At least 16 US refuelling tankers gather in Florida as Trump weighs possible Cuba strike",
     "Turkey put Hamas chief under tight protection over Israeli assassination fears, Palestinian official tells BBC",
     "Zelenskyy warns Russia is stockpiling missiles for a massive strike before New Year",
-    "Dominican Republic seizes 70,200 gallons of Cuba-bound diesel with US help as pressure on Havana mounts"
+    "Dominican Republic seizes 70,200 gallons of Cuba-bound diesel with US help as pressure on Havana mounts",
+    "Saudi strikes hit Yemen's Salif port, Amran power station and Sanaa palace as Houthi war widens",
+    "Serbia votes for president as student-backed Saicic faces Vucic ally and SNS boycott"
   ]
 }
