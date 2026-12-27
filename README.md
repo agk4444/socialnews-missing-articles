@@ -37,6 +37,16 @@ Surviving candidates are then checked against socialnews.xyz with TARGETED searc
 - Review items carry the "Reviews" category — category NAME is "Reviews", slug is "movie-reviews" (the two differ; the archive URL is /category/movies/movie-reviews/).
 - A rewritten review goes in as a SEPARATE new item with a fresh guid. The importer never updates existing posts, so editing an item in place does nothing.
 
+## As-is pieces (user-supplied, author 23)
+
+When the site owner sends a document (usually a docx) to add as-is: publish it unchanged — no rewrite, no "Source: AI Generated" line, `<author>23</author>`.
+
+- **Hyperlinks (Dec 23, 2026 lesson):** a docx hyperlink is `<w:hyperlink r:id="...">` with the URL in `word/_rels/document.xml.rels` — NOT a `w:instrText` HYPERLINK field, and `python-docx paragraph.text` silently drops hyperlink markup. Walk each paragraph's runs + `w:hyperlink` elements, resolve `r:id` through document.xml.rels, and emit `<a href="...">anchor</a>` for linked runs. The cafeteria guide shipped without its only link; the Chennai guide the same day proved the fix.
+- **Numbered lists (Dec 26, 2026 lesson):** never carry numbered-list lines as separate `<p>` paragraphs with literal "1. "/"2. " prefixes — the importer turns each into its own single-item list and strips the number, so every item renders as "1." on the site. Emit one `<ol>` with all the `<li>` items for a contiguous list (still inside the one escaped text node), or drop the number prefix.
+- **Headings (Dec 26, 2026 lesson):** section headings render as plain paragraphs — the site does not bold them — so wrap every heading line in `<strong>…</strong>`.
+- **Image:** use the docx's embedded photo when one exists; otherwise generate an AI illustration (or use a suitable real site photo). No hotlinked source photos.
+- **Verify before reporting complete:** check the rendered numbering and headings on the live site post, not just the feed XML. Do NOT re-edit a live feed item to fix a missed link or formatting slip — the importer never updates imported posts.
+
 ## Item schema
 
 Each new item follows the existing items exactly: `<author>25</author>`; 2-3 categories; autopostToMastodon on; two applesection entries (copy from an existing item); jetpackmsg (title + hashtags + #socialnewsxyz); fresh UUID guid `http://specpals.com/html_parser/ians_download.php?param=missing-<uuid4>`; pubDate current (RFC 2822); description MUST be ONE fully-escaped text node — escaped `<img>` tag first (class='aligncenter size-full', alt/title = item title) pointing at `https://agk4444.github.io/socialnews-missing-articles/images/<slug>.jpg` (or the real site photo's URL when the photo default applies), then escaped `<p>` body paragraphs, ending with escaped `<p>Source: AI Generated</p>`. NO literal child elements inside any `<description>` — never append `<p>` subelements; with ElementTree, set `desc.text` to the full HTML string and remove any `<p>` children. Verify before every push: the XML parses AND `grep -c '<p>' missing.xml` is 0 AND every description contains its body text as escaped `&lt;p&gt;`.
