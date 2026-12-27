@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 507,
+  "count": 509,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -508,6 +508,8 @@
     "At least 80 grand jury subpoenas issued in federal probe of Ilhan Omar's immigration history",
     "Ukraine hits Russian missile-parts plant with home-grown missiles in first all-domestic strike",
     "Joao Pedro marks injury return with hat-trick as Chelsea beat Coventry 3-1",
-    ""Student-backed Radomir Saicic wins Serbia's presidency in landslide, preliminary results show"
+    "Student-backed Radomir Saicic wins Serbia's presidency in landslide, preliminary results show",
+    "Brazil swelters through hottest Christmas in 83 years as Rio hits 40.7C and thousands seek care",
+    "Nor'easter poised to hit 60 million across 14 states with flooding rain, 70 mph winds and up to 16 inches of snow"
   ]
 }
