@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 473,
+  "count": 475,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -474,6 +474,8 @@
     "Heavy snow strands Japan's year-end travellers as 200 flights and 500 trains are cancelled",
     "Haaland and Doku send Man City second as Liverpool's Boxing Day winning run ends at Hull",
     "South Sudan army helicopter explodes in midair after emergency landing, killing all 15 on board",
-    "Russian drone breaches Polish airspace and crashes near Hrubieszow, Warsaw says"
+    "Russian drone breaches Polish airspace and crashes near Hrubieszow, Warsaw says",
+    "Israel says it killed Hezbollah military chief Bilal Abu Issa in strike near Beirut",
+    "Man stabs woman and three children to death in Florida apartment, then tries to kill himself, police say"
   ]
 }
