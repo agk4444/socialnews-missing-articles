@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 502,
+  "count": 504,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -503,6 +503,8 @@
     "First arrests in Rs 92.54-crore Bank of Maharashtra cyber heist as probe shifts to Delhi and Noida",
     "BJP takes 17 of 35 Chandigarh wards as Congress tops votes and AAP collapses to three",
     "Rogers warns internet and TV customers after breach exposes account details in three provinces",
-    "Myanmar's Min Aung Hlaing begins China visit for Mekong summit ahead of February peace conference"
+    "Myanmar's Min Aung Hlaing begins China visit for Mekong summit ahead of February peace conference",
+    "China wraps up two trade-barrier probes into US but holds back findings",
+    "At least 80 grand jury subpoenas issued in federal probe of Ilhan Omar's immigration history"
   ]
 }
