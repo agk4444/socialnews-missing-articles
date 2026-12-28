@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 535,
+  "count": 536,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -536,6 +536,7 @@
     "Nature, SpringerLink still offline on fourth day after Springer Nature cyberattack",
     "At least six killed as boat capsizes off Ecuador's El Nino-hit Esmeraldas coast",
     "Record Himalayan snow and rain kill at least 12 as avalanches cut off Kashmir villages",
-    "El Nino heatwave kills 13 in southern Bolivia as temperatures hit 40C"
+    "El Nino heatwave kills 13 in southern Bolivia as temperatures hit 40C",
+    "Trump calls Federal Reserve America's 'biggest and most dangerous enemy' in fresh attack over interest rates"
   ]
 }
