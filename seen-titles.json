@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 520,
+  "count": 522,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -521,6 +521,8 @@
     "Ecuador's El Nino death toll passes 100 as refinery oil spill pollutes rivers",
     "Russian strikes kill four and wound 12 in Ukraine, damaging energy sites in eight regions",
     "Sudan declares Ethiopia an aggressor state and recalls envoy as border fighting displaces thousands",
-    "Three blasts destroy buildings in Beirut's southern suburbs as cause is disputed"
+    "Three blasts destroy buildings in Beirut's southern suburbs as cause is disputed",
+    "Third Christmas stampede in Nigeria kills 12 in Ebonyi as crowds gather for homecoming",
+    "US demanded direct talks with Iran 'within days' in secret letter, Tehran yet to reply"
   ]
 }
