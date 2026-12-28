@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 516,
+  "count": 518,
   "titles": [
     "AI firms expose Russian scheme luring foreign men to fight in Ukraine",
     "Allstate says AI-driven cyberattacks caused its weeks-long outage",
@@ -517,6 +517,8 @@
     "Chiefs shut down NFL's top-scoring 49ers 20-9 to snap seven-game win streak",
     "Reliance, Rolls-Royce seek 450 acres in Andhra Pradesh for fighter jet engine hub",
     "North Korean hackers used American AI chatbots to power crypto theft scheme, Wall Street Journal finds",
-    "Blackboard begins restoring learning platform after security incident forced worldwide shutdown"
+    "Blackboard begins restoring learning platform after security incident forced worldwide shutdown",
+    "Ecuador's El Nino death toll passes 100 as refinery oil spill pollutes rivers",
+    "Russian strikes kill four and wound 12 in Ukraine, damaging energy sites in eight regions"
   ]
 }
