@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 568,
+  "count": 569,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -569,6 +569,7 @@
     "Ravens rule Lamar Jackson out for rest of season after injury-hit year",
     "Alex Ovechkin reaches 1,700 NHL points as Capitals beat Oilers 4-2",
     "Seven Naga men killed in ambush in Manipur's Kamjong district as ethnic violence flares",
-    "UK says it cannot support US strikes on Cuba, seeing no evidence to justify them"
+    "UK says it cannot support US strikes on Cuba, seeing no evidence to justify them",
+    "Which Canadian Rail Tour Is Best for First Time Visitors?"
   ]
 }
