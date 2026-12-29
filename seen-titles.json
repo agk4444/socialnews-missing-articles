@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 558,
+  "count": 560,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -559,6 +559,8 @@
     "Gunmen on motorcycles kill at least 18 in Zamfara village raid, torch homes and shops",
     "Houthi media say at least 15 killed in reported Saudi strike on Yemen's Red Sea port of Mocha",
     "China puts first national AI law before lawmakers, 81 articles balancing growth and security",
-    "Iran confirms US message seeking direct talks but rules them out until sanctions and blockade end"
+    "Iran confirms US message seeking direct talks but rules them out until sanctions and blockade end",
+    "Anthropic removes hidden device check from Claude Desktop after privacy backlash, admits code went too far",
+    "Kano records 630 diphtheria deaths in 2026 as state figures clash with hospital toll"
   ]
 }
