@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 551,
+  "count": 553,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -455,6 +455,7 @@
     "Tesla's driver-assistance system wins EU-wide approval, rollout to follow in January",
     "Texas judge rules TikTok broke state child-safety law over parental controls",
     "Texas tornado kills one and wrecks more than 100 homes as Christmas storm snarls travel",
+    "Thailand's Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
     "Thaksin rules out political comeback at 77, saying he is done with politics as he defends amnesty bid",
     "Third Christmas stampede in Nigeria kills 12 in Ebonyi as crowds gather for homecoming",
     "Third infant dies from cold in Gaza as storms flood displacement camps",
@@ -528,6 +529,7 @@
     "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai after hospitalization",
     "US warplane disables Panama-flagged cargo ship Ken G in Gulf of Oman over Iran blockade",
     "US warship filmed 12 km off Cuba's coast as fears of a strike mount",
+    "Ukraine and Russia agree lists for December 30 prisoner swap bringing 700 Ukrainians home for New Year",
     "Ukraine hits Russian missile-parts plant with home-grown missiles in first all-domestic strike",
     "Ukraine says it regained another 100 sq km in east as Vivaldi counteroffensive ends",
     "Ukraine strikes Crimea bridge again, halting traffic days before holiday ceasefires",
