@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 571,
+  "count": 573,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -572,6 +572,8 @@
     "UK says it cannot support US strikes on Cuba, seeing no evidence to justify them",
     "Which Canadian Rail Tour Is Best for First Time Visitors?",
     "Ivory Coast sends 750 troops to Haiti to join UN-backed anti-gang force",
-    "NASA rolls Artemis III moon rocket to launch pad for January fuelling test"
+    "NASA rolls Artemis III moon rocket to launch pad for January fuelling test",
+    "AI-assisted breach may have exposed household records of 459,000 families in Taiwan",
+    "Chinese state buyers snap up over 700,000 tonnes of US soybeans overnight"
   ]
 }
