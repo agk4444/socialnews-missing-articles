@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here \u2014 same event, even under a different headline \u2014 is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 601,
+  "count": 603,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -602,6 +602,8 @@
     "Projectile hits tanker at Saudi Aramco's Jazan refinery as Houthis warn ships off Red Sea ports",
     "Singapore Pools cyberattack exposes identity data of about 494,000 customers",
     "Kim Jong Un calls US strike on Cuba 'barbaric' and vows to expand North Korea's nuclear forces",
-    "Brush fire near Kailua-Kona burns about 1,200 acres as evacuation orders lift with no homes lost"
+    "Brush fire near Kailua-Kona burns about 1,200 acres as evacuation orders lift with no homes lost",
+    "South Korea ends 2026 with no children sent abroad for adoption, a first in seven decades",
+    "Mikaela Shiffrin claims record-extending 111th World Cup win in Gosau slalom"
   ]
 }
