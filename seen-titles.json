@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 608,
+  "count": 610,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -609,6 +609,8 @@
     "Cuba denies any talks with Washington after Trump says Rubio is in contact with Havana",
     "Russia and Ukraine to exchange final 1,400 prisoners of war over two days in largest swap of the conflict",
     "Bangladesh launches nationwide security crackdown after Hasina's failed return leaves at least 17 dead",
-    "Security forces bust underground Maoist arms factory in Andhra Pradesh's Polavaram forests"
+    "Security forces bust underground Maoist arms factory in Andhra Pradesh's Polavaram forests",
+    "Twelve Indians lured by Thailand job offers say they are held in Myanmar cyber-scam compound and appeal for rescue",
+    "Death toll rises to eight in Leverkusen building blast as police suspect resident deliberately caused explosion"
   ]
 }
