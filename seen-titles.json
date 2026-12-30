@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 620,
+  "count": 622,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -621,6 +621,8 @@
     "US issues emergency orders keeping power plants in five states ready to run through the winter",
     "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
     "UAE orders trial of flydubai co-pilot over alleged bid to crash Dubai-Tel Aviv flight into Israeli airport",
-    "Hacker defaces French parliament websites and puts claimed 35 million records up for sale"
+    "Hacker defaces French parliament websites and puts claimed 35 million records up for sale",
+    "Schumer hands Fetterman a Foreign Relations seat and leaves El-Sayed off the panel, fuelling a Democratic row",
+    "Telangana unveils Rs 30,000 crore El Nino plan, Rs 9,000 crore Rythu Bharosa for 71 lakh farmers on February 8"
   ]
 }
