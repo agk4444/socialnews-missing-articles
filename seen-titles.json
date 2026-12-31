@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 653,
+  "count": 655,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -654,6 +654,8 @@
     "Tour bus plunges 50 metres off icy road in eastern Turkey, killing 23 on way to Georgia",
     "Trump signs law banning Chinese cars from US roads until at least 2042",
     "Trump ends duty-free AGOA access for South Africa and Rwanda from January 1",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan's Gedaref as three die"
+    "Al Jazeera cameraman killed in drone strike on hotel in Sudan's Gedaref as three die",
+    "Papuan leaders press Prabowo for peace talks after December riots killed at least 62",
+    "Ecuador orders nightly curfew in six coastal provinces from January 4 in gang crackdown"
   ]
 }
