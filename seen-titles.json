@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 674,
+  "count": 676,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -675,6 +675,8 @@
     "Nine-year-old Roma girl shot dead in Hungary after family reported racist threats",
     "Cambodia detains North Korean man over $1.2 billion crypto fraud",
     "Fujitsu to invest $1.85 billion in quantum computing over five years to build Japan's own supply chain",
-    "Lightning suspend reigning NHL MVP Nikita Kucherov without pay and say they will trade him"
+    "Lightning suspend reigning NHL MVP Nikita Kucherov without pay and say they will trade him",
+    "Militants kill 18 Pakistani soldiers in drone attack on border post in Balochistan",
+    "Israeli strikes killed at least 400 civilians in Iran, nine-month Times investigation finds"
   ]
 }
