@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 717,
+  "count": 719,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -718,6 +718,8 @@
     "EU bans Russian LNG imports for good as full ban takes effect on New Year's Day",
     "US intelligence has found no sign Cuba is developing missiles that can hit America, sources say",
     "Cuba frees opposition leader Cuesta Morua after 57 hours but keeps him under house arrest",
-    "Anthropic says it blocked hack attempts like the one that stole Google's Gemini code"
+    "Anthropic says it blocked hack attempts like the one that stole Google's Gemini code",
+    "Ecuador orders evacuation of 157,000 as El Niño death toll reaches 114",
+    "UK Channel migrant crossings fall to six-year low in 2026"
   ]
 }
