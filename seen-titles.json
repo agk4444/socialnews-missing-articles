@@ -1,6 +1,6 @@
 {
   "note": "Every story title ever carried by the missing-articles feed (from git history of missing.xml). A candidate matching any title here — same event, even under a different headline — is already on socialnews.xyz: it was imported as a site post when it was in the feed. Reject it. Append each newly added story's title here in the same commit that adds it to missing.xml.",
-  "count": 734,
+  "count": 735,
   "titles": [
     "122 migrants found on Thai island as police open human trafficking probe into ransom camp",
     "2026 becomes deadliest year on record in US immigration detention as three die in four days",
@@ -735,6 +735,7 @@
     "At least 25 migrants feared dead as boat hits abandoned platform off Tunisia",
     "Colombian airstrike kills 31 in La Guajira as rebels bomb army base in Pamplona",
     "Wisconsin governor commutes 'Making a Murderer' subject Brendan Dassey's life sentence",
-    "Machado calls January 23 protests in Venezuela to demand a date for presidential election"
+    "Machado calls January 23 protests in Venezuela to demand a date for presidential election",
+    "Monthly or Yearly Premium? Use a Term Insurance Premium Calculator Before Buying a Term Plan"
   ]
 }
